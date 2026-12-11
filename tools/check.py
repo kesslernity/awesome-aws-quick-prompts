@@ -26,8 +26,14 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SURFACES = ["chat", "research", "spaces", "quick-sight", "flows"]
-SURFACE_TITLES = {"chat": "Chat", "research": "Research", "spaces": "Spaces",
-                  "quick-sight": "Quick Sight", "flows": "Flows"}
+# Headings in the README list, written for the people who use the prompts.
+SURFACE_TITLES = {"chat": "Write, read and think things through (Chat)",
+                  "research": "Research a topic (Research)",
+                  "spaces": "Get answers from your team's documents (Spaces)",
+                  "quick-sight": "Understand your numbers (Quick Sight)",
+                  "flows": "Set up something you do every week (Flows)"}
+# Markers the README must hold; the per surface counts are optional.
+README_REQUIRED = ["n-prompts", "list"]
 REQUIRED = ["name", "surface", "category", "summary", "use_when", "inputs",
             "writes", "outputs"]
 SECTIONS = ["## Prompt", "## Before you run it", "## What you get", "## Boundaries"]
@@ -148,7 +154,7 @@ def readme_values(prompts):
         rows = [p for p in prompts if p[1] == s]
         if not rows:
             continue
-        lines.append(f"\n### {SURFACE_TITLES[s]} ({len(rows)})\n")
+        lines.append(f"\n### {SURFACE_TITLES[s]}\n")
         for path, _, _, fm, body in rows:
             title = re.search(r"^# (.+)$", body, re.M).group(1)
             lines.append(f"- [{title}]({path}): {fm['summary']}")
@@ -163,7 +169,9 @@ def apply_readme(text, values):
     for key, value in values.items():
         pat = re.compile(r"(<!-- %s:start -->)(.*?)(<!-- %s:end -->)" % (re.escape(key), re.escape(key)), re.S)
         if not pat.search(text):
-            raise SystemExit(f"README.md: marker {key} not found")
+            if key in README_REQUIRED:
+                raise SystemExit(f"README.md: marker {key} not found")
+            continue
         wrap = "\n" if key == "list" else ""
         text = pat.sub(lambda m: m.group(1) + wrap + value + m.group(3), text)
     return text
