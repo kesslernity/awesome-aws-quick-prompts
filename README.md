@@ -6,7 +6,7 @@ None of these prompts sends, posts or changes anything. They read what you point
 
 **New to AI at work?** [AI Quick Start Essentials](https://trainings.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=hero) is a free 35 minute course on using AI well and safely.
 
-**Want more prompts like these?** [AI at Work](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=hero) is a free newsletter every two weeks: tested prompts, the AI news that matters, a four minute read.
+**Want practical AI tips?** [AI at Work](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=hero) is a free newsletter every two weeks with practical AI tips for your work. A four minute read.
 
 **Comparing AI tools?** [AI Seat Index](https://aiseatindex.com/?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=free_tools) lists what each enterprise AI seat costs and what comes with it, each price sourced and dated.
 
