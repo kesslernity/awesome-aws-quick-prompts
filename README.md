@@ -75,6 +75,14 @@ Each prompt also has a short "Before you run it" note. It takes ten seconds to r
 - **Quick Sight:** open your dashboard or dataset first, then paste the prompt in the chat beside it.
 - **Flows:** paste the prompt in chat. Quick describes the flow it would build and lists its steps before it builds anything.
 
+## Videos
+
+Three short videos on AWS Quick, under four minutes each. Watch them in order in the [AWS Quick playlist](https://www.youtube.com/playlist?list=PLXC7umP7uZ9M).
+
+- [AWS Quick, explained](https://youtu.be/66Pr2JJ4qv4): what it is, who it's for and what it costs.
+- [Your first useful hour in AWS Quick](https://youtu.be/H0-C6tkqIrA): five real jobs, using the free prompts.
+- [AWS Quick Flows: a test run takes real actions](https://youtu.be/j84iLaOHRvw): building flows that only read first, then flows that wait for your yes.
+
 ## More from the same author
 
 - [601 prompts for Microsoft 365 Copilot](https://github.com/kesslernity/awesome-microsoft-copilot-prompts)
