@@ -10,6 +10,8 @@ None of these prompts sends, posts or changes anything. They read what you point
 
 **Comparing AI tools?** [AI Seat Index](https://aiseatindex.com/?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=free_tools) lists what each enterprise AI seat costs and what comes with it, each price sourced and dated.
 
+**Rolling AWS Quick out at work?** [The AWS Quick Deployment Kit, $97](https://store.kesslernity.com/l/aws-quick-deployment-kit?utm_source=github&utm_medium=readme&utm_campaign=awsq_prompts&utm_content=first_screen_paid): 27 field guides, a 90-day plan, a governance checklist, ten agent configurations and worksheets. A paid product with its own terms.
+
 ## How to use a prompt
 
 1. **Pick a prompt** from the list below and open it.
